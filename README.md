@@ -1,39 +1,27 @@
 # Mehran Taghipour-Gorjikolaie
 
-### AI/ML Engineer | Researcher | Medical AI, Computer Vision & Optimization
+**Machine learning engineer and researcher, London**
 
-Based in the United Kingdom.
+I build machine learning that reads medical images and signals, and take it from research to real devices. I lead the AI work on MammoScreen, a €7M breast screening programme, and work with UBT Srl, the company behind the scanner.
 
-I am an AI/ML engineer and researcher with experience in machine learning, medical imaging, computer vision, optimization algorithms, and research software development.
+**[See my portfolio, with live demos](https://mehrantaghipour.github.io)**
 
-My work combines applied research with practical software engineering, including reproducible experiments, containerized applications, and automated testing.
+## Selected work
 
-## Professional Research & Engineering
+| Project | What it is |
+|---|---|
+| [Clinical ML prediction service](https://mehrantaghipour.github.io/projects/clinical-ml.html) | A model as a tested web service with a database and an AWS pipeline. [Code](https://github.com/MehranTaghipour/clinical-ml-prediction-service) |
+| [AI for the MammoWave scanner](https://mehrantaghipour.github.io/projects/ubt.html) | Taking a breast cancer detection model from research to a medical device |
+| [ResearchPilot](https://mehrantaghipour.github.io/projects/researchpilot.html) | A local AI research assistant that checks its own claims, and where those checks fail |
+| [Five-camera 3D scanner](https://mehrantaghipour.github.io/projects/3d-imaging.html) | A portable rig that captures a dog's head in 3D in about a second |
+| [Counting medicines](https://mehrantaghipour.github.io/projects/pharmacy.html) | Object detection for stock control, tested in a working pharmacy |
 
-My professional research includes applications of artificial intelligence and machine learning to medical imaging, including:
+Code for the MammoWave, 3D scanner and pharmacy work is not public. The project pages explain the methods and results.
 
-- Breast cancer detection using hierarchical machine learning
-- Breast density classification using microwave imaging
-- Optimization and evaluation of machine learning models
-- Research software development and experimental workflows
+## Tools
 
-Selected research contributions are documented in peer-reviewed publications.
+Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Optuna, FastAPI, PostgreSQL, Docker, GitHub Actions, AWS
 
-*Associated proprietary source code and research datasets are not publicly distributed.*
+## Contact
 
-## Independent Open-Source Development
-
-I am developing independent Python-based software projects focused on optimization, reproducible experiments, and practical AI engineering.
-
-Planned public projects include:
-
-- **OptimizerLab:** An interactive optimization and benchmarking workbench with a web GUI, Docker support, and multiple optimization algorithms.
-- **Optimization AI Agent:** A separate future project using reusable optimization components.
-
-## Technical Areas
-
-Python · Machine Learning · Deep Learning · Computer Vision · Optimization · Docker · Git · GitHub Actions · MLOps
-
-## Connect
-
-[LinkedIn](https://uk.linkedin.com/in/mehran-taghipourgorjikolaie) | [GitHub](https://github.com/MehranTaghipour)
+[LinkedIn](https://www.linkedin.com/in/mehran-taghipourgorjikolaie/) · [Google Scholar](https://scholar.google.com/citations?user=rgMu4GQAAAAJ) · [Publications](https://mehrantaghipour.github.io/publications.html)
